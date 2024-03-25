@@ -1,0 +1,1 @@
+If you use `maff.fuzz` or any of the other fuzz functions, call `checkfuzz` once to verify that the RNG is working properly. If the check fails it will throw an exception. You may still be able to use the fuzz functions, with the caveat that it will not be reproducible.
